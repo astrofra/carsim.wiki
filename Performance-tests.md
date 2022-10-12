@@ -8,9 +8,9 @@
 
 Main linear light is disabled. No direct source light. IBL only.
 
-- Interior view
+- Interior view : 900fps
 
-- Exterior view
+- Exterior view : 1550fps
 
 
 # "No main light" + "Stripped PBR shader" renders
