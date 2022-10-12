@@ -1,3 +1,5 @@
+_screenshots will always read a lesser framerate value, due to the capture process_
+
 # Hardware/Software specifications
 
 - Windows 10 64bits
