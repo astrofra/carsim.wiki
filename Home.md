@@ -1,3 +1,5 @@
 Welcome to the carsim wiki!
 
-[[Center of mass]]
+- [[Center of mass]]
+- [[Performance tests]]
+
