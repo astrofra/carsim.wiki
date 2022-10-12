@@ -23,6 +23,10 @@ Main linear light is disabled. No direct source light. IBL only.
 Main linear light is disabled. No direct source light. IBL only.<br>
 PBR shader was stripped, all the code processing the direct lights was disabled.
 
-- Interior view
+- Interior view : 1550fps
 
-- Exterior view
+- Exterior view : 1550fps
+
+![image](https://user-images.githubusercontent.com/6149095/195446139-686fc016-5ba2-4006-9ae9-2c22b03d3f73.png)<br>
+![image](https://user-images.githubusercontent.com/6149095/195446301-6641f210-cbfa-4bd1-b187-5fbb0f83a0fb.png)
+
