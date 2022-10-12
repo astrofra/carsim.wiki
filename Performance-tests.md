@@ -1,8 +1,8 @@
 # Reference renders
 
-- Interior view
+- Interior view : 760fps
 
-- Exterior view
+- Exterior view : 1110fps
 
 # "No main light" renders
 
