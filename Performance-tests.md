@@ -1,3 +1,9 @@
+# Hardware/Software specifications
+
+- Windows 10 64bits
+- GeForce GTX 1080, Driver 516.40
+- Intel(R) Xeon(R) CPU E5-2678 v3 @ 2.50GHz
+
 # Reference renders
 
 - Interior view : 760fps
