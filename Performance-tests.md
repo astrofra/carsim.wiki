@@ -3,8 +3,11 @@
 - Windows 10 64bits
 - GeForce GTX 1080, Driver 516.40
 - Intel(R) Xeon(R) CPU E5-2678 v3 @ 2.50GHz
+- Rendering window 1280 x 720 x MSAA 4x
 
 # Reference renders
+
+1 linear light, PSSM shadow maps (1024x1024). No pointlight/no spotlight.
 
 - Interior view : 760fps
 
