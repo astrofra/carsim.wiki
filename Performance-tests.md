@@ -21,7 +21,7 @@ Main linear light is disabled. No direct source light. IBL only.
 # "No main light" + "Stripped PBR shader" renders
 
 Main linear light is disabled. No direct source light. IBL only.<br>
-PBR shader was stripped, all the code processing the direct lights was disabled.
+PBR shader was stripped, [[all the code processing the direct lights was disabled]].
 
 - Interior view : 1550fps
 
