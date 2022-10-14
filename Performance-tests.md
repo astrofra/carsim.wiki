@@ -1,4 +1,5 @@
 _screenshots will always read a lesser framerate value, due to the capture process_
+_everything was done on the same configuration, same driver, same application, same conditions, no other app in the background_
 
 # Hardware/Software specifications
 
@@ -63,6 +64,18 @@ Main linear light is disabled. No direct source light. IBL only.
 
 ![image](https://user-images.githubusercontent.com/6149095/195848456-2bbff966-c2a7-46fd-9b8d-077391e80199.png)
 ![image](https://user-images.githubusercontent.com/6149095/195848648-8432a0fa-e563-4135-a78c-05aa20e3f12d.png)
+
+# "No main light" + "Stripped PBR shader" renders
+
+Main linear light is disabled. No direct source light. IBL only.<br>
+PBR shader was stripped, [[all the code processing the direct lights was disabled]].
+
+- Interior view : 1680fps
+- Exterior view : 1680fps
+
+![image](https://user-images.githubusercontent.com/6149095/195850459-31261437-1259-4e15-8228-301abd408251.png)
+![image](https://user-images.githubusercontent.com/6149095/195850538-faac5db0-10d8-429e-b016-8f3def90843f.png)
+
 
 
 
