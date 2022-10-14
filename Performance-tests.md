@@ -8,6 +8,10 @@ _everything was done on the same configuration, same driver, same application, s
 - Intel(R) Xeon(R) CPU E5-2678 v3 @ 2.50GHz
 - Rendering window 1280 x 720 x MSAA 4x
 
+# 3D model specifications
+ - 40000 triangles (car body)
+ - 4 x 2000 triangles (4 wheels)
+
 # Reference renders
 
 ## 5 materials car model
