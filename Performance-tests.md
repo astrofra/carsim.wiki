@@ -9,7 +9,9 @@ _screenshots will always read a lesser framerate value, due to the capture proce
 
 # Reference renders
 
-## 5 materials, 3 x 3 textures (2k, 4k / albedo, orm, normal)
+## 5 materials car model
+ - 3 x 3 textures (2k, 4k / albedo, orm, normal)
+ - body, parts, interior, front grid, glasses
 
 1 linear light, PSSM shadow maps (1024x1024). No pointlight/no spotlight.
 
@@ -42,4 +44,19 @@ PBR shader was stripped, [[all the code processing the direct lights was disable
 
 ![image](https://user-images.githubusercontent.com/6149095/195446139-686fc016-5ba2-4006-9ae9-2c22b03d3f73.png)<br>
 ![image](https://user-images.githubusercontent.com/6149095/195446301-6641f210-cbfa-4bd1-b187-5fbb0f83a0fb.png)
+
+## 2 materials car model
+ - 1 x 3 textures (4k / albedo, orm, normal)
+ - body, glasses
+
+1 linear light, PSSM shadow maps (1024x1024). No pointlight/no spotlight.
+
+- Interior view : 940fps
+
+- Exterior view : 1280fps
+
+![image](https://user-images.githubusercontent.com/6149095/195847483-525bde46-7cce-4f33-8ff7-113c0daf4e05.png)
+![image](https://user-images.githubusercontent.com/6149095/195847605-4d00a423-cb2a-4d61-a6a9-fe0fda473c00.png)
+
+
 
