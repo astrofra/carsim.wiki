@@ -16,7 +16,6 @@ _screenshots will always read a lesser framerate value, due to the capture proce
 1 linear light, PSSM shadow maps (1024x1024). No pointlight/no spotlight.
 
 - Interior view : 760fps
-
 - Exterior view : 1110fps
 
 ![image](https://user-images.githubusercontent.com/6149095/195444592-07b6e865-a5cc-48f7-8985-f2fbaf7972f8.png)<br>
@@ -27,7 +26,6 @@ _screenshots will always read a lesser framerate value, due to the capture proce
 Main linear light is disabled. No direct source light. IBL only.
 
 - Interior view : 900fps
-
 - Exterior view : 1550fps
 
 ![image](https://user-images.githubusercontent.com/6149095/195445294-5632d54e-a021-43a5-88ba-8e3b4c8d0ddd.png)<br>
@@ -39,7 +37,6 @@ Main linear light is disabled. No direct source light. IBL only.<br>
 PBR shader was stripped, [[all the code processing the direct lights was disabled]].
 
 - Interior view : 1550fps
-
 - Exterior view : 1550fps
 
 ![image](https://user-images.githubusercontent.com/6149095/195446139-686fc016-5ba2-4006-9ae9-2c22b03d3f73.png)<br>
@@ -52,11 +49,20 @@ PBR shader was stripped, [[all the code processing the direct lights was disable
 1 linear light, PSSM shadow maps (1024x1024). No pointlight/no spotlight.
 
 - Interior view : 940fps
-
 - Exterior view : 1280fps
 
 ![image](https://user-images.githubusercontent.com/6149095/195847483-525bde46-7cce-4f33-8ff7-113c0daf4e05.png)
 ![image](https://user-images.githubusercontent.com/6149095/195847605-4d00a423-cb2a-4d61-a6a9-fe0fda473c00.png)
+
+# "No main light" renders
+
+Main linear light is disabled. No direct source light. IBL only.
+
+- Interior view : 1050fps
+- Exterior view : 1550fps
+
+![image](https://user-images.githubusercontent.com/6149095/195848456-2bbff966-c2a7-46fd-9b8d-077391e80199.png)
+![image](https://user-images.githubusercontent.com/6149095/195848648-8432a0fa-e563-4135-a78c-05aa20e3f12d.png)
 
 
 
