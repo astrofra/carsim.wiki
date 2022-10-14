@@ -9,6 +9,8 @@ _screenshots will always read a lesser framerate value, due to the capture proce
 
 # Reference renders
 
+## 5 materials, 3 x 3 textures (2k, 4k / albedo, orm, normal)
+
 1 linear light, PSSM shadow maps (1024x1024). No pointlight/no spotlight.
 
 - Interior view : 760fps
